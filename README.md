@@ -1,13 +1,1 @@
-Live site (Vercel): https://fischer-labs.vercel.app
-# Fischer Labs landing page
-React + Vite. Requires Node 20.19+ (or 22.12+).
-
-    npm install
-    npm run dev       # http://localhost:5173
-    npm run build     # production build in dist/
-    npm run preview
-
-- Desktop layout scales from the 1600x900 reference (`--u`); below 900px it stacks.
-- Logo, orbit and streaks are original SVG; the sphere passes in front of and behind the F.
-- Motion is CSS + requestAnimationFrame (Framer Motion was not needed). Reduced motion is respected.
-- Nav links jump to on-page items; replace the hrefs when real pages exist.
+Welcome to the official GitHub page for Fischer Labs (https://fischer-labs.vercel.app/), the parent company of Camscore. Fischer Labs is focused on designing, building, and scaling modern software products and digital solutions centered on performance, reliability, and intuitive user experiences. As the parent organization behind Camscore, our team engineers high-impact tools and platforms built with clean architecture and practical innovation. Explore our repositories to follow active development, discover open-source contributions, and stay updated on new releases across our product ecosystem. Visit our website to learn more about Fischer Labs, explore Camscore, and connect with us on upcoming projects.
