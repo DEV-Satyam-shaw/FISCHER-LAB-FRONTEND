@@ -1,3 +1,4 @@
+Live site (Vercel): https://fischer-labs.vercel.app
 # Fischer Labs landing page
 React + Vite. Requires Node 20.19+ (or 22.12+).
 
